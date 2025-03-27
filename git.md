@@ -100,8 +100,18 @@ git log --graph
 ## Tags
 
 ```bash
-git tag v1
-git push tags
+git tag v1 -m "<commit_message>"
+git show v1
 ```
 
 ![alt text](image-3.png)
+
+---
+
+## Aliases
+
+```bash
+alias git st='git status'
+alias git ck='git checkout'
+alias git br='git branch'
+```
