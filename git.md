@@ -53,4 +53,55 @@ git config --list --show-scope
 
 ---
 
-# 
+# How it works ?
+
+![alt text](image.png)
+
+```bash
+# Intiale git repo from scratch
+git init
+```
+
+```bash
+git clone <url_repo>
+```
+
+```bash
+git pull
+```
+
+```bash
+git fetch
+```
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+```bash
+# Specify untrack files
+vim .gitignore
+.env
+secrets/*
+```
+
+---
+
+## Logs
+
+```bash
+git log
+git log --pretty=oneline
+git log --graph
+```
+
+---
+
+## Tags
+
+```bash
+git tag v1
+git push tags
+```
+
+![alt text](image-3.png)
