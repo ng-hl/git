@@ -67,10 +67,12 @@ git clone <url_repo>
 ```
 
 ```bash
+# Fetch + merge from origin/master to master (local)
 git pull
 ```
 
 ```bash
+# Pull all remotes modifications (branches)
 git fetch
 ```
 
@@ -114,4 +116,27 @@ git show v1
 alias git st='git status'
 alias git ck='git checkout'
 alias git br='git branch'
+```
+
+---
+
+## Branches
+
+```bash
+git branch <branch_name>
+git checkout <branch_name>
+
+# Both
+git checkout -b <branch_name>
+```
+
+```bash
+# Merge to master form branch2
+git checkout master
+git merge branch2
+```
+
+```bash
+# Remove branch
+git branch -d <branch_name>
 ```
